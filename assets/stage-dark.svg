@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">khaos — Love coding. Build in the open.</title>
+<desc id="desc">A personal coding workspace with a gently animated open-source collaboration graph.</desc>
+<defs>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#253140" stroke-width=".7"/></pattern>
+ <linearGradient id="wash" x1="0" x2="1" y2="1"><stop stop-color="#67e8c4" stop-opacity=".08"/><stop offset="1" stop-color="#b9a0ff" stop-opacity=".06"/></linearGradient>
+</defs>
+<style>
+ .flow{stroke-dasharray:5 11;animation:flow 12s linear infinite}
+ .pulse{animation:pulse 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .cursor{animation:blink 1.4s step-end infinite}
+ @keyframes flow{to{stroke-dashoffset:-160}}
+ @keyframes pulse{50%{opacity:.35}}
+ @keyframes blink{50%{opacity:0}}
+ @media(prefers-reduced-motion:reduce){.flow,.pulse,.cursor{animation:none}}
+</style>
+<rect x=".5" y=".5" width="999" height="339" rx="20" fill="#0d1117" stroke="#253140"/>
+<rect x="1" y="1" width="998" height="338" rx="20" fill="url(#wash)"/>
+<path d="M640 1H980Q999 1 999 20V320Q999 339 980 339H640Z" fill="url(#grid)" opacity=".65"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+ <circle cx="43" cy="35" r="4" fill="#67e8c4"/><text x="57" y="40" font-size="11" letter-spacing="2" fill="#8b949e">KHAOS / PERSONAL WORKSPACE</text>
+ <text x="42" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="750" letter-spacing="-4" fill="#e6edf3">khaos<tspan fill="#67e8c4">.</tspan></text>
+ <text x="45" y="173" font-size="19" fill="#e6edf3">Love coding. Build in the open.</text>
+ <text x="45" y="208" font-size="13" fill="#8b949e">Curiosity into code. Ideas into something real.</text>
+ <path d="M45 239H545" stroke="#253140"/>
+ <text x="45" y="270" font-size="11" letter-spacing="1.5" fill="#67e8c4">LEARN</text><text x="126" y="270" font-size="11" fill="#8b949e">/</text>
+ <text x="151" y="270" font-size="11" letter-spacing="1.5" fill="#67e8c4">BUILD</text><text x="232" y="270" font-size="11" fill="#8b949e">/</text>
+ <text x="257" y="270" font-size="11" letter-spacing="1.5" fill="#67e8c4">CONTRIBUTE</text>
+ <text x="45" y="309" font-size="11" fill="#8b949e">$ let's build something together<tspan class="cursor" fill="#67e8c4">_</tspan></text>
+</g>
+<g fill="none" stroke="#253140" stroke-width="2">
+ <path d="M685 113H744Q766 113 766 135V204Q766 226 790 226H887"/>
+ <path d="M685 226H725Q744 226 744 204V135Q744 113 766 113H887"/>
+ <path d="M766 169H887"/>
+</g>
+<g class="flow" fill="none" stroke="#67e8c4" stroke-width="1.5"><path d="M685 113H744Q766 113 766 135V204Q766 226 790 226H887"/><path d="M685 226H725Q744 226 744 204V135Q744 113 766 113H887"/></g>
+<g fill="#141d28" stroke="#253140"><rect x="642" y="85" width="68" height="55" rx="12"/><rect x="642" y="198" width="68" height="55" rx="12"/><rect x="856" y="85" width="68" height="55" rx="12"/><rect x="856" y="198" width="68" height="55" rx="12"/><rect x="856" y="149" width="68" height="39" rx="10"/></g>
+<g font-family="ui-monospace, Consolas, monospace" font-size="21" text-anchor="middle" fill="#67e8c4"><text x="676" y="120">&lt;/&gt;</text><text x="676" y="233">{ }</text><text x="890" y="120">git</text><text x="890" y="233">PR</text><text x="890" y="175" font-size="13" fill="#b9a0ff">+1</text></g>
+<circle cx="766" cy="169" r="9" fill="#0d1117" stroke="#67e8c4" stroke-width="2"/><circle class="pulse" cx="766" cy="169" r="3" fill="#67e8c4"/>
+<text x="785" y="290" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="2" fill="#8b949e">BETTER, TOGETHER.</text>
+</svg>

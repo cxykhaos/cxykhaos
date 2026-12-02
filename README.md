@@ -1,37 +1,15 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stage-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stage-light.svg" />
+    <img src="./assets/stage-light.svg" width="100%" alt="khaos — Love coding. Build in the open." />
+  </picture>
+</p>
 
-# Hey, I'm khaos 👋
+热爱 coding，享受把想法一点点变成现实的过程。对新技术保持好奇，也很乐意参与开源项目：修复 bug、完善文档、讨论方案，或一起实现有趣的新功能。
 
-### Love coding. Build together. Share openly.
+相信好的软件来自持续打磨，也来自开放的交流与协作。**如果你有有趣的开源项目，欢迎找我一起写代码。**
 
-热爱写代码，也热爱开源。期待与有趣的人一起，把想法变成真正有用的东西。
+<sub>Passionate about coding, curious by default, and always happy to contribute. Let's learn, build, and share in the open.</sub>
 
-[Explore my projects](https://github.com/cxykhaos?tab=repositories) · [Let's connect](https://github.com/cxykhaos)
-
-</div>
-
----
-
-### 🧑‍💻 A little about me
-
-- **Coding is my happy place.** 享受从一个想法出发，逐步把它实现的过程。
-- **Open source, open mind.** 乐意参与开源项目，也欢迎一起交流、协作和探索。
-- **Always curious.** 保持好奇，在实践中学习，在分享中成长。
-
-### 🤝 Let's build something together
-
-我相信，开源的魅力不只是代码公开，更是大家一起把事情做得更好。
-
-无论是修复一个 bug、完善一份文档、讨论一个想法，还是一起实现新功能，都是值得投入的贡献。
-
-**如果你有有趣的开源项目，或正在寻找一起 coding 的伙伴，欢迎交流！**
-
----
-
-<div align="center">
-
-**Keep learning · Keep building · Keep sharing**
-
-<sub>用代码实现想法，用开源连接彼此。</sub>
-
-</div>
+[探索我的项目 →](https://github.com/cxykhaos?tab=repositories)
