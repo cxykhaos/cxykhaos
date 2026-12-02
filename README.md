@@ -1,21 +1,37 @@
-# 关注我的公众号 程序员khaos
+<div align="center">
 
-### Hi there 👋
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cxykhaos&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+# Hey, I'm khaos 👋
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=cxykhaos&show_icons=true&theme=Gradient)
+### Love coding. Build together. Share openly.
 
-<!--
-**cxykhaos/cxykhaos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+热爱写代码，也热爱开源。期待与有趣的人一起，把想法变成真正有用的东西。
 
-Here are some ideas to get you started:
+[Explore my projects](https://github.com/cxykhaos?tab=repositories) · [Let's connect](https://github.com/cxykhaos)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### 🧑‍💻 A little about me
+
+- **Coding is my happy place.** 享受从一个想法出发，逐步把它实现的过程。
+- **Open source, open mind.** 乐意参与开源项目，也欢迎一起交流、协作和探索。
+- **Always curious.** 保持好奇，在实践中学习，在分享中成长。
+
+### 🤝 Let's build something together
+
+我相信，开源的魅力不只是代码公开，更是大家一起把事情做得更好。
+
+无论是修复一个 bug、完善一份文档、讨论一个想法，还是一起实现新功能，都是值得投入的贡献。
+
+**如果你有有趣的开源项目，或正在寻找一起 coding 的伙伴，欢迎交流！**
+
+---
+
+<div align="center">
+
+**Keep learning · Keep building · Keep sharing**
+
+<sub>用代码实现想法，用开源连接彼此。</sub>
+
+</div>
