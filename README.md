@@ -12,4 +12,6 @@
 
 <sub>Passionate about coding, curious by default, and always happy to contribute. Let's learn, build, and share in the open.</sub>
 
+**联系我 · QQ：`992308975`** · 欢迎交流技术与开源项目。
+
 [探索我的项目 →](https://github.com/cxykhaos?tab=repositories)
